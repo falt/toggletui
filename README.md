@@ -26,14 +26,26 @@ This means you can run ToggleTUI all day without hitting rate limits!
 
 ## Installation
 
-### Prerequisites
+### Option 1: Homebrew (Easiest - macOS/Linux)
 
-Make sure you have Go installed (1.21 or higher):
 ```bash
-go version
+brew install falt/tap/toggletui
 ```
 
-### Option 1: Quick Install (Recommended)
+That's it! Then just run:
+```bash
+toggletui
+```
+
+On first run, you'll be prompted to enter your API token.
+
+### Option 2: Quick Install Script
+
+**Prerequisites:** Go 1.21 or higher
+
+```bash
+go version  # Check if Go is installed
+```
 
 Run our install script that handles everything automatically:
 
@@ -60,7 +72,7 @@ source ~/.zshrc  # or ~/.bashrc for bash users
 toggletui
 ```
 
-### Option 2: Manual Installation
+### Option 3: Manual Installation
 
 If you prefer to install manually:
 
@@ -89,7 +101,7 @@ toggletui
 
 On first run, you'll be prompted to enter your API token.
 
-### Option 3: Build from source
+### Option 4: Build from source
 
 ```bash
 git clone https://github.com/falt/toggletui.git
@@ -98,7 +110,7 @@ go build -o toggletui
 ./toggletui
 ```
 
-### Option 3: Download pre-built binary
+### Option 5: Download pre-built binary
 
 Download the latest release from the [Releases page](https://github.com/falt/toggletui/releases).
 
