@@ -26,10 +26,60 @@ This means you can run ToggleTUI all day without hitting rate limits!
 
 ## Installation
 
-### Option 1: Using `go install` (Recommended)
+### Prerequisites
+
+Make sure you have Go installed (1.21 or higher):
+```bash
+go version
+```
+
+### Option 1: Quick Install (Recommended)
+
+Run our install script that handles everything automatically:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/falt/toggletui/main/install-global.sh | bash
+```
+
+Or download and run manually:
+
+```bash
+wget https://raw.githubusercontent.com/falt/toggletui/main/install-global.sh
+chmod +x install-global.sh
+./install-global.sh
+```
+
+The script will:
+- Install toggletui using `go install`
+- Automatically add `~/go/bin` to your PATH
+- Configure your shell (bash/zsh/fish)
+
+After installation, restart your terminal or run:
+```bash
+source ~/.zshrc  # or ~/.bashrc for bash users
+toggletui
+```
+
+### Option 2: Manual Installation
+
+If you prefer to install manually:
 
 ```bash
 go install github.com/falt/toggletui@latest
+```
+
+Then add to your PATH:
+```bash
+# For zsh (macOS default)
+echo 'export PATH="$HOME/go/bin:$PATH"' >> ~/.zshrc
+source ~/.zshrc
+
+# For bash
+echo 'export PATH="$HOME/go/bin:$PATH"' >> ~/.bashrc
+source ~/.bashrc
+
+# For fish
+fish_add_path ~/go/bin
 ```
 
 Then run:
@@ -39,7 +89,7 @@ toggletui
 
 On first run, you'll be prompted to enter your API token.
 
-### Option 2: Build from source
+### Option 3: Build from source
 
 ```bash
 git clone https://github.com/falt/toggletui.git
