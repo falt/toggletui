@@ -1,0 +1,10 @@
+.env
+toggletui
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+vendor/
+.DS_Store
